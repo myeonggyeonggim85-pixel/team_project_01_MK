@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="길잡이 로고: 이정표">
+  <title>길잡이</title>
+  <rect width="120" height="120" rx="14" fill="#00c655"/>
+  <line x1="60" y1="24" x2="60" y2="99.5" stroke="#000" stroke-width="9.5" stroke-linecap="round"/>
+  <polygon points="30,27.75 79.25,27.75 93.5,40 79.25,52.25 30,52.25" fill="#000"/>
+  <polygon points="90,62 41.25,62 26.75,74 41.25,86 90,86" fill="#fff"/>
+</svg>
